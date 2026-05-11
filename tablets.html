@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>TECH.CORE | Tablets</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Space+Grotesk:wght@600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link href="css/styles.css" rel="stylesheet"/>
+  <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1c1b1b",
+                    "surface-container": "#eeeef0",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary-container": "#fffbff",
+                    "on-primary-container": "#858383",
+                    "secondary": "#b7102a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f3f3f5",
+                    "surface-bright": "#f9f9fb",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-surface": "#2f3132",
+                    "surface-dim": "#d9dadc",
+                    "surface": "#f9f9fb",
+                    "primary": "#000000",
+                    "on-tertiary-container": "#838484",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1a1c1d",
+                    "inverse-on-surface": "#f0f0f2",
+                    "surface-container-high": "#e8e8ea",
+                    "on-surface": "#1a1c1d",
+                    "secondary-fixed-dim": "#ffb3b1",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#db313f",
+                    "on-secondary-fixed": "#410007",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-highest": "#e2e2e4",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#1c1b1b",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-fixed": "#ffdad8",
+                    "on-secondary-fixed-variant": "#92001c",
+                    "outline": "#747878",
+                    "background": "#f9f9fb",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e2e2e4",
+                    "on-surface-variant": "#444748"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "lg": "48px",
+                    "md": "24px",
+                    "gutter": "16px",
+                    "container-margin": "20px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Inter"],
+                    "label-caps": ["Space Grotesk"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "price-display": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "price-display": ["20px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+    <script defer="" src="js/app.js"></script>
+</head>
+<body class="bg-surface text-on-surface font-body-md">
+  <header class="bg-surface dark:bg-primary-container border-b border-surface-container-highest dark:border-primary-fixed-dim docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-container-margin h-20 max-w-[1280px] mx-auto">
+  <div class="flex items-center gap-base">
+    <button class="active:scale-95 duration-150 text-primary dark:text-primary-fixed md:hidden">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+    <h1 class="font-display-lg text-headline-md md:text-display-lg font-black tracking-tighter text-primary dark:text-primary-fixed">TECH.CORE</h1>
+  </div>
+  <nav class="hidden md:flex gap-md mx-base">
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="index.html">Home</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="catalogo.html">Catalog</a>
+    <a class="text-secondary dark:text-secondary-fixed-dim font-bold transition-colors font-label-caps text-label-caps uppercase" href="tablets.html">Tablets</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="accesorios.html">Accesorios</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase js-account-link" href="login.html">Account</a>
+  </nav>
+  <div class="flex items-center gap-base">
+    <div id="authQuickActionContainer" class="flex items-center gap-xs text-[10px] font-bold text-on-surface-variant mr-2 uppercase"></div>
+    <button class="active:scale-95 duration-150 text-primary dark:text-primary-fixed">
+      <span class="material-symbols-outlined">shopping_bag</span>
+    </button>
+  </div>
+</div>
+  </header>
+
+  <main class="max-w-[1280px] mx-auto px-container-margin py-lg pb-32">
+    <section class="mb-lg">
+      <h2 class="font-headline-lg text-headline-lg text-primary mb-xs">Zona de Tablets</h2>
+      <p class="text-on-surface-variant">Potencia y versatilidad para tu flujo de trabajo creativo.</p>
+    </section>
+
+    <section class="grid grid-cols-1 md:grid-cols-4 gap-md">
+      <!-- Tablet Card 1 -->
+      <div class="bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <span class="absolute top-sm left-sm z-10 bg-secondary text-white px-base py-xs rounded-full font-label-caps text-[10px] uppercase">Flagship</span>
+          <img alt="Tab Core Air" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_dP5N0VTkRzcvRF8e7--iH2PD6jA69fRzKQysoBspF8QzfjdPf4tLncWhH9-uLZU3xPBMlEnRjciSzhF6wp8_UFd-30jAHyUJbBQH756vXD1h4OnBHuR5buO8Bs78mmHb8yXINq-sjuc8iPP8KspomVCJWp5_CBiiJkriCJUEluM0VDgjqA1pscGtrtNOx_5j41WFFdwiw8N9oRSqP5niV7O-f580CnJcbOrr34kOQlTynqb0QvI6ihYoAXevHEfi-eAuxIU0rBw"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Tab Core Air</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Pantalla Retina X y chip M2.</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">S/ 2,499</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated js-add-cart" data-add-cart="true" data-product-name="Tab Core Air" data-product-price="2499" data-product-image="https://lh3.googleusercontent.com/aida-public/AB6AXuB_dP5N0VTkRzcvRF8e7--iH2PD6jA69fRzKQysoBspF8QzfjdPf4tLncWhH9-uLZU3xPBMlEnRjciSzhF6wp8_UFd-30jAHyUJbBQH756vXD1h4OnBHuR5buO8Bs78mmHb8yXINq-sjuc8iPP8KspomVCJWp5_CBiiJkriCJUEluM0VDgjqA1pscGtrtNOx_5j41WFFdwiw8N9oRSqP5niV7O-f580CnJcbOrr34kOQlTynqb0QvI6ihYoAXevHEfi-eAuxIU0rBw">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tablet Card 2 -->
+      <div class="bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <img alt="Tab Core Pro" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Tab Core Pro 12.9"</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Rendimiento extremo para profesionales.</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">S/ 3,799</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated js-add-cart" data-add-cart="true" data-product-name="Tab Core Pro 12.9" data-product-price="3799" data-product-image="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tablet Card 3 -->
+      <div class="bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <img alt="Tab Core Mini" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1589739900266-43b2843f4c12?w=800"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Tab Core Mini</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Potencia compacta en la palma de tu mano.</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">S/ 1,899</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated js-add-cart" data-add-cart="true" data-product-name="Tab Core Mini" data-product-price="1899" data-product-image="https://images.unsplash.com/photo-1589739900266-43b2843f4c12?w=800">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Tablet Card 4 -->
+      <div class="bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <img alt="Tab Core Lite" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://images.unsplash.com/photo-1527698266440-12104e498b76?w=800"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Tab Core Lite</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Ideal para estudiantes y entretenimiento.</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">S/ 1,299</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated js-add-cart" data-add-cart="true" data-product-name="Tab Core Lite" data-product-price="1299" data-product-image="https://images.unsplash.com/photo-1527698266440-12104e498b76?w=800">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 bg-surface dark:bg-primary-container pb-safe border-t border-surface-container-highest dark:border-primary-fixed-dim md:hidden">
+    <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="index.html">
+      <span class="material-symbols-outlined">home</span>
+      <span class="font-label-caps text-[10px] uppercase">Home</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="catalogo.html">
+      <span class="material-symbols-outlined">grid_view</span>
+      <span class="font-label-caps text-[10px] uppercase">Catalog</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim font-bold transition-colors active:opacity-80" href="tablets.html">
+      <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">tablet_android</span>
+      <span class="font-label-caps text-[10px] uppercase">Tablets</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="accesorios.html">
+      <span class="material-symbols-outlined">widgets</span>
+      <span class="font-label-caps text-[10px] uppercase">Accesorios</span>
+    </a>
+    <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80 js-account-link" href="login.html">
+      <span class="material-symbols-outlined">person</span>
+      <span class="font-label-caps text-[10px] uppercase">Account</span>
+    </a>
+  </nav>
+
+  <footer class="w-full py-xl px-container-margin flex flex-col md:flex-row justify-between items-start gap-md bg-primary dark:bg-tertiary">
+  </footer>
+</body>
+</html>

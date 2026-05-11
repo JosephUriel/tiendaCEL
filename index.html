@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;family=Space+Grotesk:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script defer="" src="js/app.js"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1c1b1b",
+                    "surface-container": "#eeeef0",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary-container": "#fffbff",
+                    "on-primary-container": "#858383",
+                    "secondary": "#b7102a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f3f3f5",
+                    "surface-bright": "#f9f9fb",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-surface": "#2f3132",
+                    "surface-dim": "#d9dadc",
+                    "surface": "#f9f9fb",
+                    "primary": "#000000",
+                    "on-tertiary-container": "#838484",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1a1c1d",
+                    "inverse-on-surface": "#f0f0f2",
+                    "surface-container-high": "#e8e8ea",
+                    "on-surface": "#1a1c1d",
+                    "secondary-fixed-dim": "#ffb3b1",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#db313f",
+                    "on-secondary-fixed": "#410007",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-highest": "#e2e2e4",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#1c1b1b",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-fixed": "#ffdad8",
+                    "on-secondary-fixed-variant": "#92001c",
+                    "outline": "#747878",
+                    "background": "#f9f9fb",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e2e2e4",
+                    "on-surface-variant": "#444748"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "lg": "48px",
+                    "md": "24px",
+                    "gutter": "16px",
+                    "container-margin": "20px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Inter"],
+                    "label-caps": ["Space Grotesk"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "price-display": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "price-display": ["20px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+  </head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-primary-container border-b border-surface-container-highest dark:border-primary-fixed-dim docked full-width top-0 sticky z-50">
+<div class="flex justify-between items-center w-full px-container-margin h-20 max-w-[1280px] mx-auto">
+  <div class="flex items-center gap-base">
+    <button class="active:scale-95 duration-150 text-primary dark:text-primary-fixed md:hidden">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+    <h1 class="font-display-lg text-headline-md md:text-display-lg font-black tracking-tighter text-primary dark:text-primary-fixed">TECH.CORE</h1>
+  </div>
+  <nav class="hidden md:flex gap-md mx-base">
+    <a class="text-secondary dark:text-secondary-fixed-dim font-bold transition-colors font-label-caps text-label-caps uppercase" href="index.html">Home</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="catalogo.html">Catalog</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="tablets.html">Tablets</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="accesorios.html">Accesorios</a>
+    <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase js-account-link" href="login.html">Account</a>
+  </nav>
+  <div class="flex items-center gap-base">
+      <div id="authQuickActionContainer" class="flex items-center gap-xs text-[10px] font-bold text-on-surface-variant mr-2 uppercase"></div>
+    <button class="active:scale-95 duration-150 text-primary dark:text-primary-fixed">
+      <span class="material-symbols-outlined">shopping_bag</span>
+    </button>
+  </div>
+</div>
+</header>
+<main class="max-w-[1280px] mx-auto pb-32">
+<!-- Hero Section: Flagship Phone -->
+<section class="relative w-full overflow-hidden bg-white px-container-margin py-xl flex flex-col md:flex-row items-center justify-between gap-lg">
+<div class="z-10 max-w-xl">
+<span class="font-label-caps text-label-caps uppercase text-secondary mb-base block">NUEVO LANZAMIENTO</span>
+<h2 class="font-display-lg text-display-lg mb-md text-primary">Xiaomi 17 Ultra</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-lg">Precisión absoluta en cada píxel. La ingeniería del futuro ahora en tus manos con el nuevo procesador de alto rendimiento.</p>
+<div class="flex flex-wrap gap-md">
+<button class="bg-secondary text-on-primary px-lg py-md rounded-lg font-headline-md active:scale-95 transition-transform btn-primary-animated" data-href="detalle.html">Comprar Ahora</button>
+<a class="border border-primary text-primary px-lg py-md rounded-lg font-headline-md active:scale-95 transition-transform btn-link btn-outline-animated inline-flex items-center justify-center" href="detalle.html">Ver Detalles</a>
+</div>
+</div>
+<div class="relative w-full aspect-square md:w-1/2">
+<img alt="CORE PH-1 Ultra" class="w-full h-full object-contain mix-blend-multiply" data-alt="A professional studio product shot of a sleek, high-end smartphone with a matte black finish. The phone is positioned diagonally against a pure white background with soft, sophisticated lighting. Subtle red light accents emphasize the premium metallic edges and camera housing. The image embodies a minimalist, corporate digital luxury aesthetic with sharp focus and high contrast." src="https://i02.appmifile.com/809_operator_sg/07/02/2026/befa336850fc137b9a0bb3fabcfca3f5.png?f=webp"/>
+</div>
+</section>
+<!-- Category Grid: Asymmetric Bento Layout -->
+<section class="px-container-margin py-xl">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- iOS Large Card -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-xl bg-white border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] h-[400px]">
+<img alt="iOS Ecosystem" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A premium close-up of a modern iOS device screen showing vibrant application icons in a bright, minimalist setting. The lighting is clean and high-key, highlighting the glass and aluminum textures of the device. The background features expansive white space and subtle geometric shadows, reinforcing a corporate and high-performance brand identity. Vibrant red accents appear in the UI elements on the screen." src="https://images.unsplash.com/photo-1605170439002-90845e8c0137?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-lg flex flex-col justify-end">
+<h3 class="font-headline-lg text-white mb-xs text-headline-lg">Ecosistema iOS</h3>
+<p class="text-white/80 font-body-md text-body-md">Potencia y simplicidad en perfecta armonía.</p>
+<span class="mt-md text-white font-label-caps text-label-caps uppercase underline decoration-secondary">Explorar iOS</span>
+</div>
+</div>
+<!-- Android Side Card -->
+<div class="relative group overflow-hidden rounded-xl bg-white border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] h-[400px]">
+<img alt="Android Universe" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A high-tech display of various Android smartphones arranged in a sleek, minimalist composition. The environment is a professional, modern studio with high-contrast black and white lighting. Sharp edges and premium textures of the phones are visible. Subtle red branding elements are integrated into the display stand. The overall atmosphere is futuristic and engineered for performance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXED_A3HdCoSU4Q4eZoxZrjrYlxC_zpr_SV98zT_uXJkvAuvRbVsj3BSOKT7He9Dr3UJqmrheKDffBfbY504LQ8-Xi_ocRGpo-EL6lzU3CciCB0iGKK0QzIRhLgNvG6zpuEgP64mAZd_2uwWvQ1IMvoWjTQm2f1MWk7Q6zJH6Eac2m2Lg2_wMct_OePa-uJrL3b2UbGgKI2mwT2SOsm8CH9zIdB0z-mmdiPwkRtSUH8P77Baq0nElVU-bvSSFouHiJdfPLqdt15Ak"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent p-lg flex flex-col justify-end">
+<h3 class="font-headline-lg text-white mb-xs text-headline-lg">Android</h3>
+<p class="text-white/80 font-body-md text-body-md">Libertad y personalización total.</p>
+<span class="mt-md text-white font-label-caps text-label-caps uppercase underline decoration-secondary">Ver Android</span>
+</div>
+</div>
+<!-- Accessories Long Card -->
+<div class="md:col-span-3 relative group overflow-hidden rounded-xl bg-white border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] h-[240px]">
+<div class="absolute inset-0 flex items-center justify-between px-lg">
+<div class="z-10">
+<h3 class="font-headline-lg text-primary text-headline-lg">Accesorios de Precisión</h3>
+<p class="text-on-surface-variant font-body-md text-body-md max-w-sm">Complementa tu experiencia con audio premium y carga ultra rápida.</p>
+<a class="mt-md text-primary font-label-caps text-label-caps uppercase block underline decoration-secondary btn-link" href="accesorios.html">Catálogo Completo</a>
+</div>
+<img alt="Accesorios" class="h-full w-auto object-contain hidden md:block" data-alt="Modern high-fidelity audio accessories and charging equipment laid out on a pristine white surface. The lighting is soft and diffused, creating a minimalist corporate aesthetic. The products feature deep black and white materials with discrete vibrant red accents on buttons or cables. The composition uses plenty of whitespace to emphasize digital luxury and precision engineering." src="https://st4.depositphotos.com/1854227/31060/i/450/depositphotos_310604670-stock-photo-nova-bana-slovakia-sept-25.jpg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Latest Arrivals: Product Cards -->
+<section class="px-container-margin py-xl">
+<div class="flex justify-between items-end mb-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Novedades</h2>
+<p class="text-on-surface-variant font-body-md">Lo último en ingeniería móvil.</p>
+</div>
+<button class="text-primary font-label-caps text-label-caps uppercase flex items-center gap-xs btn-link" data-href="catalogo.html">
+                    Ver todo <span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="flex overflow-x-auto pb-4 gap-md snap-x snap-mandatory md:grid md:grid-cols-4 md:overflow-visible no-scrollbar">
+      <!-- Product Card 1 -->
+      <div class="min-w-[280px] snap-center bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <span class="absolute top-sm left-sm z-10 bg-secondary text-white px-base py-xs rounded-full font-label-caps text-[10px] uppercase">Nuevo</span>
+          <img alt="Alpha Core" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG0jOLD1_IcYNxW-CCz9Fy8MsyUuWjvnaMd-hX1_K0y1KGhnJu9Dqkl8hEWDpeQyQXM1ulhkfnOZPbNa0Q1Mk3FrIfJVnlmYGEcGzvtLSIvtPfIKY5X6pYDZc7elE5rcVOxuGzR_LADqHZ_nQxlqJvcPZOZ-A-XqOzuAHn3mtQlWBXT5Goqgr7BlTDvudwB6tJkK6Tsi1pL2h7u_hBOxpUsgJkrpAXWzTIwmJcjtAwt86aAHpBzivJ_yiuTZRILDwJZ-QlnZvRQg0"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Alpha Core Pro</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Titanio Espacial</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">999 €</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated" data-href="detalle.html">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Product Card 2 -->
+      <div class="min-w-[280px] snap-center bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <img alt="Core Pods" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2vxZWwAraLnjEZsv7MlLLv3THw8ICXvc5rVhs2PMKWG0HeNhMDX0POQeCzC_HaCobgWsffmivQuIU_nFm-6j0f95ET0whCprLPGSt8ye52-Ny-FFLYKOuGmYgmVl2pjpzdH1HOj8ivqJPQiVchy6i55rczgk2EinReTUbAdvvABtdowtXZbRwtmcd2qWIiHzpLdOiXpyBHCd89i3UKdR9BeAZB9HuDg7KplCPnuc3NMth6v_kvolnH0zAUM2pJbe0QdQpu1OUt6Q"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Core Pods Max</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Cancelación Activa</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">249 €</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated" data-href="detalle.html">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Product Card 3 -->
+      <div class="min-w-[280px] snap-center bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <img alt="Core Watch" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuvwkDs7mpaAD0-UAzAw5g4jtfd4OzYtyNykrWa2hYWx41sET9_VC0lM63PSGDY5CPEXuR1txLIELt5CqPky7Dc6NFBjtY5iU0GKdXtMQ6g3G5qrPG1PBWLaHRJwiUIVZoBXRBEbnKNGekK_HJ29h2C0m1SDcOUvj8FZrtHYYOTGKTvyXp0zN4hde4LSDdAcV8YOlwbC_JAX5OIbGCrej3YF347fUYKkoirIZ9N_nsnJ7p2BuU-h5jvTKdzLndWIBPAkVx-PTJTPo"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Core Watch S4</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Cerámica y Acero</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">429 €</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated" data-href="detalle.html">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+      <!-- Product Card 4 -->
+      <div class="min-w-[280px] snap-center bg-white rounded-lg p-md border border-surface-container shadow-[0px_4px_20px_rgba(0,0,0,0.04)] group">
+        <div class="relative aspect-square mb-md overflow-hidden rounded-lg bg-surface-container-low">
+          <img alt="Tab Core" class="w-full h-full object-contain p-lg group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_dP5N0VTkRzcvRF8e7--iH2PD6jA69fRzKQysoBspF8QzfjdPf4tLncWhH9-uLZU3xPBMlEnRjciSzhF6wp8_UFd-30jAHyUJbBQH756vXD1h4OnBHuR5buO8Bs78mmHb8yXINq-sjuc8iPP8KspomVCJWp5_CBiiJkriCJUEluM0VDgjqA1pscGtrtNOx_5j41WFFdwiw8N9oRSqP5niV7O-f580CnJcbOrr34kOQlTynqb0QvI6ihYoAXevHEfi-eAuxIU0rBw"/>
+        </div>
+        <h4 class="font-headline-md text-headline-md text-primary mb-xs">Tab Core Air</h4>
+        <p class="text-on-surface-variant font-body-md text-body-md mb-md">Pantalla Retina X</p>
+        <div class="flex justify-between items-center">
+          <span class="font-price-display text-price-display text-secondary">799 €</span>
+          <button class="bg-primary text-on-primary p-xs rounded-lg active:scale-95 transition-transform btn-primary-animated" data-href="detalle.html">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </div>
+    </div>
+</section>
+<!-- Promotional Banner: Best Seller -->
+<section class="px-container-margin py-xl">
+<div class="bg-primary rounded-xl p-lg md:p-xl flex flex-col md:flex-row items-center gap-lg">
+<div class="flex-1 text-center md:text-left">
+<h2 class="font-display-lg text-display-lg text-on-primary mb-md">Más Vendido: PH-1 SE</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-lg">El equilibrio perfecto entre potencia y precio. Descubre por qué es el favorito de nuestra comunidad.</p>
+<button class="bg-secondary text-on-primary px-xl py-md rounded-lg font-headline-md active:opacity-80 transition-opacity btn-primary-animated" data-href="catalogo.html">Ver Oferta</button>
+</div>
+<div class="flex-1 w-full flex justify-center">
+<img alt="PH-1 SE" class="max-w-[300px] h-auto drop-shadow-2xl" data-alt="A hero product shot of a mid-range smartphone in a professional dark-themed setting. The phone features a vibrant display and a clean industrial design. Dramatic lighting highlights the metallic chassis. The composition uses a sophisticated palette of deep blacks and white highlights, with the brand's signature red integrated as a subtle backlight glow." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbLzO135JeW7H09ezpsJ3ERXZCrHdIsiEWyPRv5W5BG7801uChJN1DUivZ0eKcTHFS9wtokj557aGTqtcmAXz_TpE7wsu59d9p-KzDgi43CTc7JqTcFoc2n5uSBZwceg05BjKHaEWldEsmFInDHxf_SRNZH9_hsuNWuTfuy144SCUhPST71R5CwPF7kTMwybVaqp1AvAGQpNej37d-JXlcBqP722TVIw7oH2GCv3avawGxYUOcQ_BgTEXLkpLLKKrpoT-VIgGcVbE"/>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl px-container-margin flex flex-col md:flex-row justify-between items-start gap-md bg-primary dark:bg-tertiary">
+<div class="flex flex-col gap-sm">
+<h2 class="font-display-lg text-display-lg font-black text-on-primary dark:text-on-tertiary">TECH.CORE</h2>
+<p class="text-on-primary-container dark:text-on-tertiary-container max-w-sm">Elevando la tecnología móvil a través de la excelencia en ingeniería y diseño minimalista.</p>
+</div>
+<div class="flex flex-wrap gap-lg">
+<div class="flex flex-col gap-xs">
+<span class="text-on-primary font-bold mb-xs">Legal</span>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-all cursor-pointer">Privacy</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-all cursor-pointer">Terms</a>
+</div>
+<div class="flex flex-col gap-xs">
+<span class="text-on-primary font-bold mb-xs">Soporte</span>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-all cursor-pointer">Support</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-all cursor-pointer">Instagram</a>
+</div>
+</div>
+<div class="w-full mt-xl pt-lg border-t border-on-primary/10">
+<p class="font-body-md text-body-md text-on-primary-container dark:text-on-tertiary-container">© 2024 TECH.CORE PRECISION ENGINEERING</p>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 bg-surface dark:bg-primary-container pb-safe border-t border-surface-container-highest dark:border-primary-fixed-dim">
+  <!-- Home Active -->
+  <a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim font-bold active:opacity-80 transition-opacity" href="index.html">
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">home</span>
+    <span class="font-label-caps text-[10px] uppercase">Home</span>
+  </a>
+  <!-- Catalog Inactive -->
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80 transition-opacity" href="catalogo.html">
+    <span class="material-symbols-outlined">grid_view</span>
+    <span class="font-label-caps text-[10px] uppercase">Catalog</span>
+  </a>
+  <!-- Tablets Inactive -->
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80 transition-opacity" href="tablets.html">
+    <span class="material-symbols-outlined">tablet_android</span>
+    <span class="font-label-caps text-[10px] uppercase">Tablets</span>
+  </a>
+  <!-- Accesorios Inactive -->
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80 transition-opacity" href="accesorios.html">
+    <span class="material-symbols-outlined">widgets</span>
+    <span class="font-label-caps text-[10px] uppercase">Accesorios</span>
+  </a>
+  <!-- Account Inactive -->
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80 transition-opacity js-account-link" href="login.html">
+    <span class="material-symbols-outlined">person</span>
+    <span class="font-label-caps text-[10px] uppercase">Account</span>
+  </a>
+</nav>
+</body></html>

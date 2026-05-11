@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;family=Space+Grotesk:wght@600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="css/styles.css" rel="stylesheet"/>
+<script defer="" src="js/app.js"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-container": "#1c1b1b",
+                    "surface-container": "#eeeef0",
+                    "primary-fixed-dim": "#c8c6c5",
+                    "on-error": "#ffffff",
+                    "on-primary": "#ffffff",
+                    "tertiary-container": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "on-secondary-container": "#fffbff",
+                    "on-primary-container": "#858383",
+                    "secondary": "#b7102a",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "tertiary": "#000000",
+                    "surface-container-low": "#f3f3f5",
+                    "surface-bright": "#f9f9fb",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "tertiary-fixed": "#e2e2e2",
+                    "inverse-surface": "#2f3132",
+                    "surface-dim": "#d9dadc",
+                    "surface": "#f9f9fb",
+                    "primary": "#000000",
+                    "on-tertiary-container": "#838484",
+                    "error-container": "#ffdad6",
+                    "on-tertiary": "#ffffff",
+                    "on-primary-fixed-variant": "#474646",
+                    "on-background": "#1a1c1d",
+                    "inverse-on-surface": "#f0f0f2",
+                    "surface-container-high": "#e8e8ea",
+                    "on-surface": "#1a1c1d",
+                    "secondary-fixed-dim": "#ffb3b1",
+                    "error": "#ba1a1a",
+                    "secondary-container": "#db313f",
+                    "on-secondary-fixed": "#410007",
+                    "primary-fixed": "#e5e2e1",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container-highest": "#e2e2e4",
+                    "on-secondary": "#ffffff",
+                    "on-error-container": "#93000a",
+                    "on-primary-fixed": "#1c1b1b",
+                    "outline-variant": "#c4c7c7",
+                    "secondary-fixed": "#ffdad8",
+                    "on-secondary-fixed-variant": "#92001c",
+                    "outline": "#747878",
+                    "background": "#f9f9fb",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e2e2e4",
+                    "on-surface-variant": "#444748"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "base": "8px",
+                    "lg": "48px",
+                    "md": "24px",
+                    "gutter": "16px",
+                    "container-margin": "20px",
+                    "sm": "12px",
+                    "xs": "4px",
+                    "xl": "80px"
+            },
+            "fontFamily": {
+                    "display-lg": ["Inter"],
+                    "label-caps": ["Space Grotesk"],
+                    "headline-lg": ["Inter"],
+                    "headline-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "price-display": ["Inter"]
+            },
+            "fontSize": {
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "letterSpacing": "0em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "price-display": ["20px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+  </head>
+<body class="bg-surface text-on-surface font-body-md selection:bg-secondary selection:text-on-secondary">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-primary-container border-b border-surface-container-highest dark:border-primary-fixed-dim docked full-width top-0 sticky z-50">
+  <div class="flex justify-between items-center w-full px-container-margin h-20 max-w-[1280px] mx-auto">
+    <div class="flex items-center gap-base">
+      <button class="active:scale-95 duration-150 text-primary dark:text-primary-fixed md:hidden">
+        <span class="material-symbols-outlined">menu</span>
+      </button>
+      <h1 class="font-display-lg text-headline-md md:text-display-lg font-black tracking-tighter text-primary dark:text-primary-fixed">TECH.CORE</h1>
+    </div>
+    <nav class="hidden md:flex gap-md mx-base">
+      <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="index.html">Home</a>
+      <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="catalogo.html">Catalog</a>
+      <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="tablets.html">Tablets</a>
+      <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase" href="accesorios.html">Accesorios</a>
+      <a class="text-on-surface dark:text-on-surface-variant hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors font-label-caps text-label-caps uppercase js-account-link" href="login.html">Account</a>
+    </nav>
+    <div class="flex items-center gap-base">
+      <div id="authQuickActionContainer" class="flex items-center gap-xs text-[10px] font-bold text-on-surface-variant mr-2 uppercase"></div>
+      <button class="active:scale-95 duration-150 text-primary dark:text-primary-fixed">
+        <span class="material-symbols-outlined">shopping_bag</span>
+      </button>
+    </div>
+  </div>
+</header>
+<main class="max-w-[1280px] mx-auto px-container-margin py-md">
+<!-- Product Section -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-xl">
+<!-- Gallery: Asymmetric Layout -->
+<div class="lg:col-span-7 space-y-gutter">
+<div class="aspect-[4/5] bg-surface-container-low rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover" data-alt="A professional studio photograph of a sleek, premium titanium smartphone floating against a minimalist white background. The lighting is crisp and high-contrast, emphasizing the metallic texture and the precision-engineered camera lens. Reflections on the screen are soft and controlled, maintaining a high-end digital luxury aesthetic. The overall mood is sophisticated, clean, and technologically advanced." id="detailHeroImage" src="https://i02.appmifile.com/931_item_pe/19/03/2026/fb54789a5cebbbb325989572c2eac283.png"/>
+<div class="absolute top-sm left-sm bg-secondary text-on-secondary px-sm py-xs rounded-full font-label-caps text-label-caps">NUEVO</div>
+</div>
+<div class="grid grid-cols-3 gap-gutter">
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden cursor-pointer hover:opacity-80 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="Close-up detailed view of the camera array of a premium smartphone, showcasing three large lenses with sapphire crystal coating. The lighting highlight the precision machining of the matte titanium frame around the glass. Background is a soft-focus minimalist grey, creating a sense of engineering excellence and digital luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQtkveC7jsauTf1p7qYshUkMmvYweEaamutC5rmcp4RvDQpcGcsjqKKHnSW_zS0OllcwfO77Nz9rEL3ibJCUAozkvSAAc3ob8EKcs6vLLOQ92NPMvG97bF0exmbO0UJoJtf7NDWerv8LIOLzjk6aLFCb3idGdKOhc2UiiEFzWoEm3LkOl_E1ondXvhCurNmcfhRVWsGpS3KTGV9xe5AavDxhjjW0ubbkkEGYjK_g4gjS0YDT1id6v6LWyNmWnawceH_YqO8HqR-ec"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden cursor-pointer hover:opacity-80 transition-opacity">
+<img class="w-full h-full object-cover" data-alt="A side profile view of an ultra-slim smartphone showing its high-polished chamfered edges and tactile side buttons. The minimalist aesthetic is reinforced by a neutral grey environment and sharp, architectural lighting. This shot focuses on the thinness and structural integrity of the device, utilizing a clean white and black color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYUet2-blTe46BAakYrOEWztRjc1le74iRJfXgjywFg7zVaAjfOX66a_QUuAGhL4KRlrPb7lWr3nIl8_-nOVLKT-TGBB0RDPipxFPcJgTozNP3pbUfiJysW5e0ZULHDCv9axMatC8AWiJaFo7eESAswczY3hcwde-2zOhrKHTf_i6oy5OOWndgCmcX0KpdpvTfVkQH3AqOqAcUxfcKMsKsR8H2auTwrLCE7cHx03O5DepZWaQEt6zerkMlTMOiCfN3Ot8sknVse0s"/>
+</div>
+<div class="aspect-square bg-surface-container rounded-lg overflow-hidden cursor-pointer hover:opacity-80 transition-opacity border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="A macro photograph of a smartphone screen displaying a high-contrast minimalist interface with vibrant red accents. The glass curves slightly at the edges, catching a single sharp line of light. The image captures the extreme pixel density and clarity of the display in a dark, premium setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE7gtnQplgMeuFKBS0zrv6w9lcawr1SKZ0rRxvmdJVwrP3yaeAuWHS9LZAHvLVqSsFLUhExQ4nF9PPsPt6GzCJbq2gn7tWf136pL1jw-U-xdn9dWeCQieHCQF7Ct2jImg1q9qtYfA5yl3kMlEjz2MgvEyj68PoclPkvrKExZnMJE1ohn4yARrmxCyJiTLcS2X80YX57Hr-y80JxRHAjJoJaOKfFo4SZcO3ITJHnNBxVLbMz4VRvUD_BJnRa2H1FEIxJKLiQEtzZX4"/>
+</div>
+</div>
+</div>
+<!-- Details Sidebar -->
+<div class="lg:col-span-5 flex flex-col">
+<div class="sticky top-24">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-xs" id="detailName">Xiaomi 17 Ultra</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-md" id="detailDescription">Ingeniería de precisión en la palma de tu mano.</p>
+<div class="flex items-center gap-xs mb-lg">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star_half</span>
+</div>
+<span class="font-label-caps text-label-caps text-on-surface-variant">(128 reseñas)</span>
+</div>
+<div class="mb-lg">
+<span class="font-price-display text-price-display block mb-base">Color del Titanio</span>
+<div class="flex gap-sm" id="detailColorOptions">
+<button aria-label="Negro Titanio" class="w-10 h-10 rounded-full bg-[#121212] border-2 border-primary ring-2 ring-offset-2 ring-primary detail-color-btn" data-color="Negro Titanio" type="button"></button>
+<button aria-label="Plata Titanio" class="w-10 h-10 rounded-full bg-[#E5E2E1] border-2 border-transparent hover:border-outline transition-all detail-color-btn" data-color="Plata Titanio" type="button"></button>
+<button aria-label="Gris Titanio" class="w-10 h-10 rounded-full bg-[#444748] border-2 border-transparent hover:border-outline transition-all detail-color-btn" data-color="Gris Titanio" type="button"></button>
+</div>
+</div>
+<div class="mb-xl">
+<span class="font-price-display text-price-display block mb-base">Almacenamiento</span>
+<div class="flex flex-wrap gap-sm" id="detailStorageOptions">
+<button class="px-md py-sm border-2 border-primary bg-primary text-on-primary rounded-lg font-bold transition-all detail-storage-btn" data-storage="256GB" type="button">256GB</button>
+<button class="px-md py-sm border-2 border-outline-variant hover:border-primary rounded-lg font-bold transition-all detail-storage-btn" data-storage="512GB" type="button">512GB</button>
+<button class="px-md py-sm border-2 border-outline-variant hover:border-primary rounded-lg font-bold transition-all detail-storage-btn" data-storage="1TB" type="button">1TB</button>
+</div>
+<p class="text-sm mt-sm text-on-surface-variant" id="detailAvailabilityInfo">Selecciona color y almacenamiento para validar disponibilidad.</p>
+</div>
+<div class="mt-auto pt-lg border-t border-surface-container-highest">
+<div class="flex justify-between items-end mb-md">
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant">Precio Final</span>
+<span class="font-display-lg text-display-lg text-primary" id="detailPrice">S/ 5,999</span>
+</div>
+<span class="font-body-md text-body-md text-error mb-xs">Envío gratis</span>
+</div>
+<button class="w-full py-md bg-secondary hover:bg-secondary-container text-on-secondary font-display-lg text-headline-md rounded-lg shadow-lg active:scale-95 transition-all btn-primary-animated" data-href="catalogo.html">
+                            Comprar Ahora
+                        </button>
+<button class="w-full py-md mt-sm bg-surface border-2 border-primary text-primary font-bold rounded-lg hover:bg-primary hover:text-on-primary transition-all btn-outline-animated" data-href="catalogo.html">
+                            Añadir al Carrito
+                        </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Tech Specs: Bento Grid Style -->
+<section class="mt-xl py-xl border-t border-surface-container-highest">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-lg text-center">Especificaciones Técnicas</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<div class="p-lg bg-surface-container-lowest rounded-xl shadow-sm border border-surface-container">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md">smartphone</span>
+<h3 class="font-headline-md text-headline-md mb-base">Pantalla</h3>
+<p class="font-body-md text-on-surface-variant">Pantalla OLED Xiaomi HyperRGB de 6.9" con resolución 2K, tasa de refresco adaptativa de 1-120Hz y brillo máximo de 3500 nits. Compatible con HDR10+ y Dolby Vision®, ofrece colores DCI-P3 de 12 bits, respuesta táctil ultra rápida y tecnologías TÜV Rheinland para protección visual.</p>
+</div>
+<div class="p-lg bg-primary text-on-primary rounded-xl shadow-xl">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md">photo_camera</span>
+<h3 class="font-headline-md text-headline-md mb-base">Sistema de Cámara</h3>
+<p class="font-primary-fixed-dim">Sistema de cámaras Leica profesional con sensor principal de 50MP de 1", telefoto de 200MP y ultra gran angular de 50MP. Captura fotos ultra detalladas, zoom hasta 120x y grabación de video en 8K con Dolby Vision®. Incluye modos Pro, RAW, cámara lenta, enfoque inteligente Xiaomi ProFocus y sonido cinematográfico con 4 micrófonos.</p>
+</div>
+<div class="p-lg bg-surface-container-lowest rounded-xl shadow-sm border border-surface-container">
+<span class="material-symbols-outlined text-secondary text-4xl mb-md">battery_charging_full</span>
+<h3 class="font-headline-md text-headline-md mb-base">Batería y Carga</h3>
+<p class="font-body-md text-on-surface-variant">Batería de 6000mAh con carga rápida HyperCharge de 90W e inalámbrica de 50W para mayor autonomía y carga ultra veloz.</p>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-xl">
+<div class="flex justify-between items-center mb-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary">Reseñas de Clientes</h2>
+<button class="font-label-caps text-label-caps text-secondary underline btn-link" data-href="catalogo.html">Escribir Reseña</button>
+</div>
+<div class="space-y-md">
+<div class="p-lg bg-surface-bright rounded-xl border border-surface-container-highest">
+<div class="flex justify-between mb-sm">
+<span class="font-bold">Alejandro M.</span>
+<div class="flex text-secondary scale-75 origin-right">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-on-surface-variant">"La calidad de construcción es simplemente de otro nivel. El titanio se siente increíble y la pantalla es la mejor que he visto en un smartphone hasta la fecha."</p>
+</div>
+<div class="p-lg bg-surface-bright rounded-xl border border-surface-container-highest">
+<div class="flex justify-between mb-sm">
+<span class="font-bold">Sofía R.</span>
+<div class="flex text-secondary scale-75 origin-right">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined">star</span>
+</div>
+</div>
+<p class="text-on-surface-variant">"La cámara es excelente, especialmente el modo retrato. La batería me dura fácilmente dos días con uso moderado. Muy recomendado."</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-xl px-container-margin flex flex-col md:flex-row justify-between items-start gap-md bg-primary dark:bg-tertiary text-on-primary dark:text-on-tertiary">
+<div class="max-w-[1280px] mx-auto w-full flex flex-col md:flex-row justify-between items-start gap-xl">
+<div class="space-y-base">
+<span class="font-display-lg text-display-lg font-black text-on-primary dark:text-on-tertiary">TECH.CORE</span>
+<p class="max-w-xs text-on-primary-container dark:text-on-tertiary-container">Liderando la vanguardia tecnológica con diseños minimalistas y rendimiento sin compromisos.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-xl">
+<div class="flex flex-col gap-sm">
+<span class="font-bold text-secondary">Producto</span>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Móviles</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Accesorios</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Software</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-bold text-secondary">Empresa</span>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Sobre Nosotros</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Carreras</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Prensa</a>
+</div>
+<div class="flex flex-col gap-sm">
+<span class="font-bold text-secondary">Legal</span>
+<a class="text-on-primary dark:text-on-tertiary font-bold underline decoration-secondary" href="#">Privacidad</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Términos</a>
+<a class="text-on-primary-container dark:text-on-tertiary-container hover:text-secondary transition-all" href="#">Soporte</a>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto w-full pt-lg mt-lg border-t border-on-primary-container/20 text-center md:text-left">
+<span class="font-body-md text-body-md text-on-primary-container dark:text-on-tertiary-container">© 2024 TECH.CORE PRECISION ENGINEERING</span>
+</div>
+</footer>
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-16 bg-surface dark:bg-primary-container pb-safe border-t border-surface-container-highest dark:border-primary-fixed-dim md:hidden">
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="index.html">
+    <span class="material-symbols-outlined">home</span>
+    <span class="font-label-caps text-[10px] uppercase">Home</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="catalogo.html">
+    <span class="material-symbols-outlined">grid_view</span>
+    <span class="font-label-caps text-[10px] uppercase">Catalog</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="tablets.html">
+    <span class="material-symbols-outlined">tablet_android</span>
+    <span class="font-label-caps text-[10px] uppercase">Tablets</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-primary-container hover:text-secondary dark:hover:text-secondary-fixed-dim transition-colors active:opacity-80" href="accesorios.html">
+    <span class="material-symbols-outlined">widgets</span>
+    <span class="font-label-caps text-[10px] uppercase">Accesorios</span>
+  </a>
+  <a class="flex flex-col items-center justify-center text-secondary dark:text-secondary-fixed-dim font-bold transition-colors active:opacity-80 js-account-link" href="login.html">
+    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+    <span class="font-label-caps text-[10px] uppercase">Account</span>
+  </a>
+</nav>
+</body></html>
